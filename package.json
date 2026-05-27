@@ -1,0 +1,39 @@
+{
+  "name": "obscssed",
+  "version": "0.0.1",
+  "description": "The Sass-native design token compiler.",
+  "keywords": [
+    "sass",
+    "scss",
+    "design-tokens",
+    "design-system",
+    "css",
+    "theming"
+  ],
+  "homepage": "https://github.com/obscssed/obscssed#readme",
+  "license": "MIT",
+  "author": "Niko Gillespie (https://github.com/nikogillespie)",
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/nikogillespie"
+  },
+  "files": [
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/obscssed/obscssed.git"
+  },
+  "peerDependencies": {
+    "sass": ">=1.33.0",
+    "sass-embedded": ">=1.33.0"
+  },
+  "peerDependenciesMeta": {
+    "sass": {
+      "optional": true
+    },
+    "sass-embedded": {
+      "optional": true
+    }
+  }
+}
